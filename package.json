@@ -1,0 +1,59 @@
+{
+  "name": "dsh-captain-preset",
+  "version": "1.0.0",
+  "displayName": "总控队长预设",
+  "description": "自动调度 Subagent Hub 子代理完成「高性价比模型调研 → 高质量模型独立研判与核心实施 → 高性价比模型撰写报告与独立验收」流水线协作，并承接需要审批的落盘操作。",
+  "license": "MIT",
+  "type": "module",
+  "exports": {
+    "./package.json": "./package.json",
+    "./cordis.patch.yml": "./cordis.patch.yml",
+    "./agent.md": "./agent.md"
+  },
+  "files": [
+    "agent.md",
+    "cordis.patch.yml",
+    "package.json",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": "^22.19.0 || >=24.0.0",
+    "dsh": ">=0.2.2-rc.1 <0.3.0-0"
+  },
+  "keywords": [
+    "dsh-plugin",
+    "deepseek-harness",
+    "agent-preset",
+    "captain",
+    "subagent-hub"
+  ],
+  "dsh": {
+    "manifestVersion": 1,
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "peerDependencies": {
+    "@deepseek-ai/dsh-base": ">=0.2.2-rc.1",
+    "dsh-subagent-hub": ">=0.14.0"
+  },
+  "peerDependenciesMeta": {
+    "@deepseek-ai/dsh-base": {
+      "optional": true
+    },
+    "dsh-subagent-hub": {
+      "optional": true
+    }
+  },
+  "private": true,
+  "author": "LMHanShan",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/LMHanShan/dsh-captain-preset.git"
+  },
+  "homepage": "https://github.com/LMHanShan/dsh-captain-preset#readme",
+  "bugs": {
+    "url": "https://github.com/LMHanShan/dsh-captain-preset/issues"
+  }
+}
