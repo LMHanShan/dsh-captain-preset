@@ -1,6 +1,6 @@
 {
   "name": "dsh-captain-preset",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "displayName": "总控队长预设",
   "description": "自动调度 Subagent Hub 子代理完成「高性价比模型调研 → 高质量模型独立研判与核心实施 → 高性价比模型撰写报告与独立验收」流水线协作，并承接需要审批的落盘操作。",
   "license": "MIT",
