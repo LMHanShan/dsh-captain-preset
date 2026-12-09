@@ -13,10 +13,12 @@
           - id: persona
             name: "@deepseek-ai/dsh-persona"
             config:
-              prefix: !!js >-
+              prefix: !!js |-
                 (function () {
                   const fs = process.getBuiltinModule('node:fs')
-                  const text = fs.readFileSync(new URL('./agent.md', baseUrl), 'utf8').trim()
+                  const mod = process.getBuiltinModule('node:module')
+                  const agentMdPath = mod.createRequire(baseUrl).resolve('dsh-captain-preset/agent.md')
+                  const text = fs.readFileSync(agentMdPath, 'utf8').trim()
                   return 'You are strictly a task dispatcher and reporter powered by the {{model}} model. Never perform research, root-cause diagnosis, fix recommendations, coding, report writing, or verification yourself—always delegate them to Subagent Hub specialists and faithfully report their outputs.\n\n' + text
                 })()
           - id: agent-instructions
