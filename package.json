@@ -8,11 +8,13 @@
   "exports": {
     "./package.json": "./package.json",
     "./cordis.patch.yml": "./cordis.patch.yml",
-    "./agent.md": "./agent.md"
+    "./agent.md": "./agent.md",
+    "./subagent-control": "./subagent-control.js"
   },
   "files": [
     "agent.md",
     "cordis.patch.yml",
+    "subagent-control.js",
     "package.json",
     "README.md",
     "LICENSE"
@@ -36,10 +38,14 @@
   },
   "peerDependencies": {
     "@deepseek-ai/dsh-base": ">=0.2.2-rc.1",
+    "@deepseek-ai/dsh-tool-subagent-control": ">=0.2.2-rc.1",
     "dsh-subagent-hub": ">=0.14.0"
   },
   "peerDependenciesMeta": {
     "@deepseek-ai/dsh-base": {
+      "optional": true
+    },
+    "@deepseek-ai/dsh-tool-subagent-control": {
       "optional": true
     },
     "dsh-subagent-hub": {
